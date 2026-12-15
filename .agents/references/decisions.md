@@ -1,6 +1,6 @@
 # Architectural Decisions & Rejected Approaches (ADR Log)
 
-Append-only record of settled decisions and rejected approaches for `tashhhhhh/backfill-anki-yomitan`.
+Append-only record of settled decisions and rejected approaches for `tash-agentic/backfill-anki-yomitan`.
 
 ## Active Architecture Decisions
 

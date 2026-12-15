@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Anki add-on to backfill fields via Yomitan's API (`tashhhhhh/backfill-anki-yomitan`). Default branch: **`main`**.
+Anki add-on to backfill fields via Yomitan's API (`tash-agentic/backfill-anki-yomitan`). Default branch: **`main`**.
 
 ## Commands
 
